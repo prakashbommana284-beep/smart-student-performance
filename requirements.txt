@@ -1,7 +1,5 @@
-```text
 gradio
 pandas
-scikit-learn==YOUR_EXISTING_SKLEARN_VERSION
+scikit-learn
 joblib
 plotly
-```
